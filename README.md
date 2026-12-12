@@ -2,7 +2,7 @@
 
 Bot lấy RSS, chọn đúng năm tin theo chủ đề, biên tập bằng Ollama và dựng video MP4 cùng tập âm thanh MP3. Bản tin có phụ đề, ảnh bìa, kịch bản và liên kết tới bài gốc. Chủ đề mẫu là **AI và công nghệ**. Đổi nguồn và từ khóa trong `cau-hinh.json` để chọn chủ đề khác.
 
-## Cài đặt trên macOS
+## Cài đặt 
 
 Cần Python 3.11 trở lên, `curl`, Ollama đang chạy và eSpeak NG. Chạy trong thư mục mã nguồn:
 
