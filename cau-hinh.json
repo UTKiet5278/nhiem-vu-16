@@ -1,0 +1,16 @@
+{
+  "chu_de": "AI và công nghệ",
+  "tu_khoa": [
+    "AI", "trí tuệ nhân tạo", "artificial intelligence", "OpenAI", "ChatGPT",
+    "Gemini", "Claude", "mô hình ngôn ngữ", "robot", "chip", "bảo mật", "privacy"
+  ],
+  "rss": [
+    {"ten": "VnExpress", "url": "https://vnexpress.net/rss/khoa-hoc-cong-nghe.rss"},
+    {"ten": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {"ten": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"}
+  ],
+  "ngay_toi_da": 14,
+  "model": "qwen3:4b",
+  "giong_doc": "vi",
+  "toc_do_doc": 175
+}

@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.private/
+.DS_Store
+*.docx
+*.mp4
+*.mp3
+*.srt
+*.jpg
+ban-tin*/
+ket-qua*/
+rss-cache/
+client_secret*.json
+*token*.json
